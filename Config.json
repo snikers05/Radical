@@ -1,0 +1,31 @@
+
+{
+  "schemaVersion": 1,
+  "app": "RADICAL",
+  "version": "8.0.0",
+  "settings": {
+    "theme": "dark",
+    "panel": {
+      "width": 360,
+      "maxHeight": 620,
+      "positionX": 12,
+      "positionY": 70,
+      "collapsed": false
+    },
+    "appearance": {
+      "opacity": 0.91,
+      "blur": 24,
+      "borderRadius": 20
+    },
+    "gestures": {
+      "twoFingerDoubleTap": true,
+      "selectionMode": true
+    },
+    "behavior": {
+      "autoApply": true,
+      "saveHistory": true,
+      "historyLimit": 100
+    }
+  },
+  "rules": []
+}
